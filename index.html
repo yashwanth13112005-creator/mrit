@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern UI Website</title>
+
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #0f172a;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn, .btn-primary {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: white;
+}
+
+.btn-primary {
+    background: #38bdf8;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    gap: 20px;
+    background: #f1f5f9;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    color: white;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo">MyBrand</div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <button class="btn">Login</button>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Build Modern UI Easily</h1>
+        <p>Create stunning websites with clean and professional design.</p>
+        <button class="btn-primary">Get Started</button>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <div class="card">
+        <p>Optimized performance for better experience.</p>
+    </div>
+    <div class="card">
+        <h3>Responsive</h3>
+        <p>Works on all devices perfectly.</p>
+    </div>
+    <div class="card">
+        <h3>Secure</h3>
+        <p>High-level security standards.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 MyBrand. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
